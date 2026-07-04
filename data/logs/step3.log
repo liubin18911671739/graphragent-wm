@@ -1,0 +1,8 @@
+============================================================
+Step 3: Static GraphRAG vs GraphRAGent-WM
+============================================================
+
+=== WM vs Static GraphRAG ===
+Static-GraphRAG: QA=0.658, Faith=0.658, BoundaryF1=0.167, MAE=0.0771
+GraphRAGent-WM: QA=0.784, Faith=0.784, BoundaryF1=0.407, MAE=0.1325
+Saved to /data/workspace/graphragent-wm/results/wm_experiment_results.json

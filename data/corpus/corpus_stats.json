@@ -1,0 +1,10 @@
+{
+  "total_states": 186,
+  "total_qa": 54,
+  "novels": {
+    "luotuo": 24,
+    "pride": 61,
+    "notre": 59,
+    "crime": 42
+  }
+}

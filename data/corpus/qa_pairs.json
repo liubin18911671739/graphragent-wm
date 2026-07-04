@@ -1,0 +1,974 @@
+[
+  {
+    "novel_id": "luotuo",
+    "chapter": 2,
+    "question": "这个角色此时的心理动机是什么？",
+    "type": "role",
+    "relevance": 0.146,
+    "state": {
+      "chapter": 2,
+      "progress": 0.0833,
+      "role_understanding": 0.1966,
+      "culture_schema": 0.1118,
+      "boundary_intensity": 0.5299,
+      "narrative_grasp": 0.1932,
+      "boundary_type": "language",
+      "novel_id": "luotuo",
+      "novel_title": "骆驼祥子"
+    }
+  },
+  {
+    "novel_id": "luotuo",
+    "chapter": 4,
+    "question": "这个角色此时的心理动机是什么？",
+    "type": "role",
+    "relevance": 0.146,
+    "state": {
+      "chapter": 4,
+      "progress": 0.1667,
+      "role_understanding": 0.2788,
+      "culture_schema": 0.0569,
+      "boundary_intensity": 0.362,
+      "narrative_grasp": 0.2025,
+      "boundary_type": "language",
+      "novel_id": "luotuo",
+      "novel_title": "骆驼祥子"
+    }
+  },
+  {
+    "novel_id": "luotuo",
+    "chapter": 5,
+    "question": "这个角色此时的心理动机是什么？",
+    "type": "role",
+    "relevance": 0.226,
+    "state": {
+      "chapter": 5,
+      "progress": 0.2083,
+      "role_understanding": 0.2452,
+      "culture_schema": 0.2134,
+      "boundary_intensity": 0.4709,
+      "narrative_grasp": 0.1998,
+      "boundary_type": "cognition",
+      "novel_id": "luotuo",
+      "novel_title": "骆驼祥子"
+    }
+  },
+  {
+    "novel_id": "luotuo",
+    "chapter": 8,
+    "question": "叙述视角如何影响读者对角色的判断？",
+    "type": "cognition",
+    "relevance": 0.289,
+    "state": {
+      "chapter": 8,
+      "progress": 0.3333,
+      "role_understanding": 0.3533,
+      "culture_schema": 0.2458,
+      "boundary_intensity": 0.5983,
+      "narrative_grasp": 0.4241,
+      "boundary_type": "language",
+      "novel_id": "luotuo",
+      "novel_title": "骆驼祥子"
+    }
+  },
+  {
+    "novel_id": "luotuo",
+    "chapter": 9,
+    "question": "叙述视角如何影响读者对角色的判断？",
+    "type": "cognition",
+    "relevance": 0.298,
+    "state": {
+      "chapter": 9,
+      "progress": 0.375,
+      "role_understanding": 0.4118,
+      "culture_schema": 0.2228,
+      "boundary_intensity": 0.7354,
+      "narrative_grasp": 0.3324,
+      "boundary_type": "culture",
+      "novel_id": "luotuo",
+      "novel_title": "骆驼祥子"
+    }
+  },
+  {
+    "novel_id": "luotuo",
+    "chapter": 15,
+    "question": "这一事件反映了怎样的社会制度背景？",
+    "type": "culture",
+    "relevance": 0.461,
+    "state": {
+      "chapter": 15,
+      "progress": 0.625,
+      "role_understanding": 0.5455,
+      "culture_schema": 0.4052,
+      "boundary_intensity": 0.6961,
+      "narrative_grasp": 0.6078,
+      "boundary_type": "cognition",
+      "novel_id": "luotuo",
+      "novel_title": "骆驼祥子"
+    }
+  },
+  {
+    "novel_id": "luotuo",
+    "chapter": 19,
+    "question": "这个角色此时的心理动机是什么？",
+    "type": "role",
+    "relevance": 0.647,
+    "state": {
+      "chapter": 19,
+      "progress": 0.7917,
+      "role_understanding": 0.7024,
+      "culture_schema": 0.6093,
+      "boundary_intensity": 0.3339,
+      "narrative_grasp": 0.7266,
+      "boundary_type": "cognition",
+      "novel_id": "luotuo",
+      "novel_title": "骆驼祥子"
+    }
+  },
+  {
+    "novel_id": "luotuo",
+    "chapter": 21,
+    "question": "这一事件反映了怎样的社会制度背景？",
+    "type": "culture",
+    "relevance": 0.65,
+    "state": {
+      "chapter": 21,
+      "progress": 0.875,
+      "role_understanding": 0.7515,
+      "culture_schema": 0.5827,
+      "boundary_intensity": 0.5713,
+      "narrative_grasp": 0.7355,
+      "boundary_type": "cognition",
+      "novel_id": "luotuo",
+      "novel_title": "骆驼祥子"
+    }
+  },
+  {
+    "novel_id": "luotuo",
+    "chapter": 22,
+    "question": "叙述视角如何影响读者对角色的判断？",
+    "type": "cognition",
+    "relevance": 0.633,
+    "state": {
+      "chapter": 22,
+      "progress": 0.9167,
+      "role_understanding": 0.7512,
+      "culture_schema": 0.5541,
+      "boundary_intensity": 0.4768,
+      "narrative_grasp": 0.8007,
+      "boundary_type": "cognition",
+      "novel_id": "luotuo",
+      "novel_title": "骆驼祥子"
+    }
+  },
+  {
+    "novel_id": "pride",
+    "chapter": 4,
+    "question": "这一事件反映了怎样的社会制度背景？",
+    "type": "culture",
+    "relevance": 0.174,
+    "state": {
+      "chapter": 4,
+      "progress": 0.0656,
+      "role_understanding": 0.2088,
+      "culture_schema": 0.1516,
+      "boundary_intensity": 0.2283,
+      "narrative_grasp": 0.1481,
+      "boundary_type": "language",
+      "novel_id": "pride",
+      "novel_title": "傲慢与偏见"
+    }
+  },
+  {
+    "novel_id": "pride",
+    "chapter": 5,
+    "question": "这个角色此时的心理动机是什么？",
+    "type": "role",
+    "relevance": 0.272,
+    "state": {
+      "chapter": 5,
+      "progress": 0.082,
+      "role_understanding": 0.2104,
+      "culture_schema": 0.3129,
+      "boundary_intensity": 0.3865,
+      "narrative_grasp": 0.1735,
+      "boundary_type": "cognition",
+      "novel_id": "pride",
+      "novel_title": "傲慢与偏见"
+    }
+  },
+  {
+    "novel_id": "pride",
+    "chapter": 9,
+    "question": "叙述视角如何影响读者对角色的判断？",
+    "type": "cognition",
+    "relevance": 0.206,
+    "state": {
+      "chapter": 9,
+      "progress": 0.1475,
+      "role_understanding": 0.2583,
+      "culture_schema": 0.1709,
+      "boundary_intensity": 0.3548,
+      "narrative_grasp": 0.2134,
+      "boundary_type": "culture",
+      "novel_id": "pride",
+      "novel_title": "傲慢与偏见"
+    }
+  },
+  {
+    "novel_id": "pride",
+    "chapter": 14,
+    "question": "叙述视角如何影响读者对角色的判断？",
+    "type": "cognition",
+    "relevance": 0.293,
+    "state": {
+      "chapter": 14,
+      "progress": 0.2295,
+      "role_understanding": 0.3368,
+      "culture_schema": 0.264,
+      "boundary_intensity": 0.5841,
+      "narrative_grasp": 0.286,
+      "boundary_type": "cognition",
+      "novel_id": "pride",
+      "novel_title": "傲慢与偏见"
+    }
+  },
+  {
+    "novel_id": "pride",
+    "chapter": 16,
+    "question": "这个角色此时的心理动机是什么？",
+    "type": "role",
+    "relevance": 0.346,
+    "state": {
+      "chapter": 16,
+      "progress": 0.2623,
+      "role_understanding": 0.4269,
+      "culture_schema": 0.2927,
+      "boundary_intensity": 0.4982,
+      "narrative_grasp": 0.323,
+      "boundary_type": "culture",
+      "novel_id": "pride",
+      "novel_title": "傲慢与偏见"
+    }
+  },
+  {
+    "novel_id": "pride",
+    "chapter": 17,
+    "question": "这个角色此时的心理动机是什么？",
+    "type": "role",
+    "relevance": 0.311,
+    "state": {
+      "chapter": 17,
+      "progress": 0.2787,
+      "role_understanding": 0.2963,
+      "culture_schema": 0.3205,
+      "boundary_intensity": 0.6998,
+      "narrative_grasp": 0.2762,
+      "boundary_type": "cognition",
+      "novel_id": "pride",
+      "novel_title": "傲慢与偏见"
+    }
+  },
+  {
+    "novel_id": "pride",
+    "chapter": 19,
+    "question": "这个角色此时的心理动机是什么？",
+    "type": "role",
+    "relevance": 0.29,
+    "state": {
+      "chapter": 19,
+      "progress": 0.3115,
+      "role_understanding": 0.3558,
+      "culture_schema": 0.2461,
+      "boundary_intensity": 0.5607,
+      "narrative_grasp": 0.301,
+      "boundary_type": "language",
+      "novel_id": "pride",
+      "novel_title": "傲慢与偏见"
+    }
+  },
+  {
+    "novel_id": "pride",
+    "chapter": 23,
+    "question": "这个角色此时的心理动机是什么？",
+    "type": "role",
+    "relevance": 0.383,
+    "state": {
+      "chapter": 23,
+      "progress": 0.377,
+      "role_understanding": 0.4028,
+      "culture_schema": 0.3702,
+      "boundary_intensity": 0.7084,
+      "narrative_grasp": 0.3799,
+      "boundary_type": "language",
+      "novel_id": "pride",
+      "novel_title": "傲慢与偏见"
+    }
+  },
+  {
+    "novel_id": "pride",
+    "chapter": 28,
+    "question": "叙述视角如何影响读者对角色的判断？",
+    "type": "cognition",
+    "relevance": 0.351,
+    "state": {
+      "chapter": 28,
+      "progress": 0.459,
+      "role_understanding": 0.4024,
+      "culture_schema": 0.3162,
+      "boundary_intensity": 0.7379,
+      "narrative_grasp": 0.4648,
+      "boundary_type": "language",
+      "novel_id": "pride",
+      "novel_title": "傲慢与偏见"
+    }
+  },
+  {
+    "novel_id": "pride",
+    "chapter": 31,
+    "question": "这个角色此时的心理动机是什么？",
+    "type": "role",
+    "relevance": 0.418,
+    "state": {
+      "chapter": 31,
+      "progress": 0.5082,
+      "role_understanding": 0.4671,
+      "culture_schema": 0.3853,
+      "boundary_intensity": 0.661,
+      "narrative_grasp": 0.4844,
+      "boundary_type": "cognition",
+      "novel_id": "pride",
+      "novel_title": "傲慢与偏见"
+    }
+  },
+  {
+    "novel_id": "pride",
+    "chapter": 33,
+    "question": "这一事件反映了怎样的社会制度背景？",
+    "type": "culture",
+    "relevance": 0.492,
+    "state": {
+      "chapter": 33,
+      "progress": 0.541,
+      "role_understanding": 0.5051,
+      "culture_schema": 0.4829,
+      "boundary_intensity": 0.7018,
+      "narrative_grasp": 0.4626,
+      "boundary_type": "language",
+      "novel_id": "pride",
+      "novel_title": "傲慢与偏见"
+    }
+  },
+  {
+    "novel_id": "pride",
+    "chapter": 36,
+    "question": "叙述视角如何影响读者对角色的判断？",
+    "type": "cognition",
+    "relevance": 0.458,
+    "state": {
+      "chapter": 36,
+      "progress": 0.5902,
+      "role_understanding": 0.4619,
+      "culture_schema": 0.4558,
+      "boundary_intensity": 0.6311,
+      "narrative_grasp": 0.5767,
+      "boundary_type": "culture",
+      "novel_id": "pride",
+      "novel_title": "傲慢与偏见"
+    }
+  },
+  {
+    "novel_id": "pride",
+    "chapter": 40,
+    "question": "这个角色此时的心理动机是什么？",
+    "type": "role",
+    "relevance": 0.612,
+    "state": {
+      "chapter": 40,
+      "progress": 0.6557,
+      "role_understanding": 0.7151,
+      "culture_schema": 0.5426,
+      "boundary_intensity": 0.5315,
+      "narrative_grasp": 0.5724,
+      "boundary_type": "cognition",
+      "novel_id": "pride",
+      "novel_title": "傲慢与偏见"
+    }
+  },
+  {
+    "novel_id": "pride",
+    "chapter": 42,
+    "question": "这一事件反映了怎样的社会制度背景？",
+    "type": "culture",
+    "relevance": 0.531,
+    "state": {
+      "chapter": 42,
+      "progress": 0.6885,
+      "role_understanding": 0.5856,
+      "culture_schema": 0.4951,
+      "boundary_intensity": 0.3726,
+      "narrative_grasp": 0.5754,
+      "boundary_type": "cognition",
+      "novel_id": "pride",
+      "novel_title": "傲慢与偏见"
+    }
+  },
+  {
+    "novel_id": "pride",
+    "chapter": 46,
+    "question": "叙述视角如何影响读者对角色的判断？",
+    "type": "cognition",
+    "relevance": 0.574,
+    "state": {
+      "chapter": 46,
+      "progress": 0.7541,
+      "role_understanding": 0.6878,
+      "culture_schema": 0.4987,
+      "boundary_intensity": 0.5848,
+      "narrative_grasp": 0.6502,
+      "boundary_type": "culture",
+      "novel_id": "pride",
+      "novel_title": "傲慢与偏见"
+    }
+  },
+  {
+    "novel_id": "pride",
+    "chapter": 54,
+    "question": "叙述视角如何影响读者对角色的判断？",
+    "type": "cognition",
+    "relevance": 0.676,
+    "state": {
+      "chapter": 54,
+      "progress": 0.8852,
+      "role_understanding": 0.797,
+      "culture_schema": 0.5948,
+      "boundary_intensity": 0.4237,
+      "narrative_grasp": 0.8079,
+      "boundary_type": "culture",
+      "novel_id": "pride",
+      "novel_title": "傲慢与偏见"
+    }
+  },
+  {
+    "novel_id": "pride",
+    "chapter": 55,
+    "question": "叙述视角如何影响读者对角色的判断？",
+    "type": "cognition",
+    "relevance": 0.728,
+    "state": {
+      "chapter": 55,
+      "progress": 0.9016,
+      "role_understanding": 0.8224,
+      "culture_schema": 0.6647,
+      "boundary_intensity": 0.5261,
+      "narrative_grasp": 0.7771,
+      "boundary_type": "culture",
+      "novel_id": "pride",
+      "novel_title": "傲慢与偏见"
+    }
+  },
+  {
+    "novel_id": "pride",
+    "chapter": 56,
+    "question": "这个角色此时的心理动机是什么？",
+    "type": "role",
+    "relevance": 0.694,
+    "state": {
+      "chapter": 56,
+      "progress": 0.918,
+      "role_understanding": 0.8267,
+      "culture_schema": 0.6063,
+      "boundary_intensity": 0.4278,
+      "narrative_grasp": 0.7833,
+      "boundary_type": "language",
+      "novel_id": "pride",
+      "novel_title": "傲慢与偏见"
+    }
+  },
+  {
+    "novel_id": "pride",
+    "chapter": 57,
+    "question": "这个角色此时的心理动机是什么？",
+    "type": "role",
+    "relevance": 0.725,
+    "state": {
+      "chapter": 57,
+      "progress": 0.9344,
+      "role_understanding": 0.8089,
+      "culture_schema": 0.6696,
+      "boundary_intensity": 0.3164,
+      "narrative_grasp": 0.8845,
+      "boundary_type": "culture",
+      "novel_id": "pride",
+      "novel_title": "傲慢与偏见"
+    }
+  },
+  {
+    "novel_id": "pride",
+    "chapter": 59,
+    "question": "这一事件反映了怎样的社会制度背景？",
+    "type": "culture",
+    "relevance": 0.757,
+    "state": {
+      "chapter": 59,
+      "progress": 0.9672,
+      "role_understanding": 0.8583,
+      "culture_schema": 0.6897,
+      "boundary_intensity": 0.3401,
+      "narrative_grasp": 0.7895,
+      "boundary_type": "culture",
+      "novel_id": "pride",
+      "novel_title": "傲慢与偏见"
+    }
+  },
+  {
+    "novel_id": "notre",
+    "chapter": 3,
+    "question": "叙述视角如何影响读者对角色的判断？",
+    "type": "cognition",
+    "relevance": 0.141,
+    "state": {
+      "chapter": 3,
+      "progress": 0.0508,
+      "role_understanding": 0.1497,
+      "culture_schema": 0.1352,
+      "boundary_intensity": 0.3885,
+      "narrative_grasp": 0.1971,
+      "boundary_type": "culture",
+      "novel_id": "notre",
+      "novel_title": "巴黎圣母院"
+    }
+  },
+  {
+    "novel_id": "notre",
+    "chapter": 6,
+    "question": "这个角色此时的心理动机是什么？",
+    "type": "role",
+    "relevance": 0.26,
+    "state": {
+      "chapter": 6,
+      "progress": 0.1017,
+      "role_understanding": 0.2472,
+      "culture_schema": 0.2679,
+      "boundary_intensity": 0.4169,
+      "narrative_grasp": 0.1923,
+      "boundary_type": "language",
+      "novel_id": "notre",
+      "novel_title": "巴黎圣母院"
+    }
+  },
+  {
+    "novel_id": "notre",
+    "chapter": 7,
+    "question": "这一事件反映了怎样的社会制度背景？",
+    "type": "culture",
+    "relevance": 0.204,
+    "state": {
+      "chapter": 7,
+      "progress": 0.1186,
+      "role_understanding": 0.2676,
+      "culture_schema": 0.1612,
+      "boundary_intensity": 0.4636,
+      "narrative_grasp": 0.1895,
+      "boundary_type": "cognition",
+      "novel_id": "notre",
+      "novel_title": "巴黎圣母院"
+    }
+  },
+  {
+    "novel_id": "notre",
+    "chapter": 9,
+    "question": "这一事件反映了怎样的社会制度背景？",
+    "type": "culture",
+    "relevance": 0.289,
+    "state": {
+      "chapter": 9,
+      "progress": 0.1525,
+      "role_understanding": 0.3293,
+      "culture_schema": 0.2615,
+      "boundary_intensity": 0.6567,
+      "narrative_grasp": 0.1837,
+      "boundary_type": "culture",
+      "novel_id": "notre",
+      "novel_title": "巴黎圣母院"
+    }
+  },
+  {
+    "novel_id": "notre",
+    "chapter": 13,
+    "question": "叙述视角如何影响读者对角色的判断？",
+    "type": "cognition",
+    "relevance": 0.265,
+    "state": {
+      "chapter": 13,
+      "progress": 0.2203,
+      "role_understanding": 0.3518,
+      "culture_schema": 0.2066,
+      "boundary_intensity": 0.4834,
+      "narrative_grasp": 0.2849,
+      "boundary_type": "culture",
+      "novel_id": "notre",
+      "novel_title": "巴黎圣母院"
+    }
+  },
+  {
+    "novel_id": "notre",
+    "chapter": 19,
+    "question": "叙述视角如何影响读者对角色的判断？",
+    "type": "cognition",
+    "relevance": 0.344,
+    "state": {
+      "chapter": 19,
+      "progress": 0.322,
+      "role_understanding": 0.2987,
+      "culture_schema": 0.3738,
+      "boundary_intensity": 0.6657,
+      "narrative_grasp": 0.3116,
+      "boundary_type": "culture",
+      "novel_id": "notre",
+      "novel_title": "巴黎圣母院"
+    }
+  },
+  {
+    "novel_id": "notre",
+    "chapter": 24,
+    "question": "这个角色此时的心理动机是什么？",
+    "type": "role",
+    "relevance": 0.401,
+    "state": {
+      "chapter": 24,
+      "progress": 0.4068,
+      "role_understanding": 0.4213,
+      "culture_schema": 0.3868,
+      "boundary_intensity": 0.8032,
+      "narrative_grasp": 0.408,
+      "boundary_type": "culture",
+      "novel_id": "notre",
+      "novel_title": "巴黎圣母院"
+    }
+  },
+  {
+    "novel_id": "notre",
+    "chapter": 27,
+    "question": "这一事件反映了怎样的社会制度背景？",
+    "type": "culture",
+    "relevance": 0.409,
+    "state": {
+      "chapter": 27,
+      "progress": 0.4576,
+      "role_understanding": 0.4051,
+      "culture_schema": 0.4119,
+      "boundary_intensity": 0.7258,
+      "narrative_grasp": 0.4056,
+      "boundary_type": "culture",
+      "novel_id": "notre",
+      "novel_title": "巴黎圣母院"
+    }
+  },
+  {
+    "novel_id": "notre",
+    "chapter": 34,
+    "question": "这个角色此时的心理动机是什么？",
+    "type": "role",
+    "relevance": 0.502,
+    "state": {
+      "chapter": 34,
+      "progress": 0.5763,
+      "role_understanding": 0.4776,
+      "culture_schema": 0.519,
+      "boundary_intensity": 0.8202,
+      "narrative_grasp": 0.5222,
+      "boundary_type": "cognition",
+      "novel_id": "notre",
+      "novel_title": "巴黎圣母院"
+    }
+  },
+  {
+    "novel_id": "notre",
+    "chapter": 42,
+    "question": "这个角色此时的心理动机是什么？",
+    "type": "role",
+    "relevance": 0.536,
+    "state": {
+      "chapter": 42,
+      "progress": 0.7119,
+      "role_understanding": 0.6158,
+      "culture_schema": 0.4823,
+      "boundary_intensity": 0.5672,
+      "narrative_grasp": 0.5993,
+      "boundary_type": "language",
+      "novel_id": "notre",
+      "novel_title": "巴黎圣母院"
+    }
+  },
+  {
+    "novel_id": "notre",
+    "chapter": 50,
+    "question": "叙述视角如何影响读者对角色的判断？",
+    "type": "cognition",
+    "relevance": 0.618,
+    "state": {
+      "chapter": 50,
+      "progress": 0.8475,
+      "role_understanding": 0.7002,
+      "culture_schema": 0.563,
+      "boundary_intensity": 0.5649,
+      "narrative_grasp": 0.7125,
+      "boundary_type": "language",
+      "novel_id": "notre",
+      "novel_title": "巴黎圣母院"
+    }
+  },
+  {
+    "novel_id": "notre",
+    "chapter": 56,
+    "question": "这个角色此时的心理动机是什么？",
+    "type": "role",
+    "relevance": 0.792,
+    "state": {
+      "chapter": 56,
+      "progress": 0.9492,
+      "role_understanding": 0.8289,
+      "culture_schema": 0.7666,
+      "boundary_intensity": 0.4333,
+      "narrative_grasp": 0.7988,
+      "boundary_type": "culture",
+      "novel_id": "notre",
+      "novel_title": "巴黎圣母院"
+    }
+  },
+  {
+    "novel_id": "notre",
+    "chapter": 58,
+    "question": "这个角色此时的心理动机是什么？",
+    "type": "role",
+    "relevance": 0.682,
+    "state": {
+      "chapter": 58,
+      "progress": 0.9831,
+      "role_understanding": 0.7446,
+      "culture_schema": 0.6396,
+      "boundary_intensity": 0.3228,
+      "narrative_grasp": 0.9043,
+      "boundary_type": "culture",
+      "novel_id": "notre",
+      "novel_title": "巴黎圣母院"
+    }
+  },
+  {
+    "novel_id": "crime",
+    "chapter": 2,
+    "question": "这一事件反映了怎样的社会制度背景？",
+    "type": "culture",
+    "relevance": 0.153,
+    "state": {
+      "chapter": 2,
+      "progress": 0.0476,
+      "role_understanding": 0.2003,
+      "culture_schema": 0.1213,
+      "boundary_intensity": 0.4102,
+      "narrative_grasp": 0.2265,
+      "boundary_type": "language",
+      "novel_id": "crime",
+      "novel_title": "罪与罚"
+    }
+  },
+  {
+    "novel_id": "crime",
+    "chapter": 6,
+    "question": "叙述视角如何影响读者对角色的判断？",
+    "type": "cognition",
+    "relevance": 0.178,
+    "state": {
+      "chapter": 6,
+      "progress": 0.1429,
+      "role_understanding": 0.2365,
+      "culture_schema": 0.1398,
+      "boundary_intensity": 0.438,
+      "narrative_grasp": 0.2222,
+      "boundary_type": "culture",
+      "novel_id": "crime",
+      "novel_title": "罪与罚"
+    }
+  },
+  {
+    "novel_id": "crime",
+    "chapter": 8,
+    "question": "这一事件反映了怎样的社会制度背景？",
+    "type": "culture",
+    "relevance": 0.324,
+    "state": {
+      "chapter": 8,
+      "progress": 0.1905,
+      "role_understanding": 0.304,
+      "culture_schema": 0.3374,
+      "boundary_intensity": 0.4634,
+      "narrative_grasp": 0.1931,
+      "boundary_type": "cognition",
+      "novel_id": "crime",
+      "novel_title": "罪与罚"
+    }
+  },
+  {
+    "novel_id": "crime",
+    "chapter": 9,
+    "question": "这个角色此时的心理动机是什么？",
+    "type": "role",
+    "relevance": 0.281,
+    "state": {
+      "chapter": 9,
+      "progress": 0.2143,
+      "role_understanding": 0.2111,
+      "culture_schema": 0.3276,
+      "boundary_intensity": 0.6017,
+      "narrative_grasp": 0.2585,
+      "boundary_type": "culture",
+      "novel_id": "crime",
+      "novel_title": "罪与罚"
+    }
+  },
+  {
+    "novel_id": "crime",
+    "chapter": 11,
+    "question": "叙述视角如何影响读者对角色的判断？",
+    "type": "cognition",
+    "relevance": 0.32,
+    "state": {
+      "chapter": 11,
+      "progress": 0.2619,
+      "role_understanding": 0.3388,
+      "culture_schema": 0.3076,
+      "boundary_intensity": 0.6317,
+      "narrative_grasp": 0.3054,
+      "boundary_type": "language",
+      "novel_id": "crime",
+      "novel_title": "罪与罚"
+    }
+  },
+  {
+    "novel_id": "crime",
+    "chapter": 16,
+    "question": "这一事件反映了怎样的社会制度背景？",
+    "type": "culture",
+    "relevance": 0.383,
+    "state": {
+      "chapter": 16,
+      "progress": 0.381,
+      "role_understanding": 0.4578,
+      "culture_schema": 0.3339,
+      "boundary_intensity": 0.5692,
+      "narrative_grasp": 0.3339,
+      "boundary_type": "language",
+      "novel_id": "crime",
+      "novel_title": "罪与罚"
+    }
+  },
+  {
+    "novel_id": "crime",
+    "chapter": 17,
+    "question": "这一事件反映了怎样的社会制度背景？",
+    "type": "culture",
+    "relevance": 0.432,
+    "state": {
+      "chapter": 17,
+      "progress": 0.4048,
+      "role_understanding": 0.4165,
+      "culture_schema": 0.4428,
+      "boundary_intensity": 0.6615,
+      "narrative_grasp": 0.3434,
+      "boundary_type": "language",
+      "novel_id": "crime",
+      "novel_title": "罪与罚"
+    }
+  },
+  {
+    "novel_id": "crime",
+    "chapter": 18,
+    "question": "叙述视角如何影响读者对角色的判断？",
+    "type": "cognition",
+    "relevance": 0.379,
+    "state": {
+      "chapter": 18,
+      "progress": 0.4286,
+      "role_understanding": 0.4377,
+      "culture_schema": 0.3394,
+      "boundary_intensity": 0.4742,
+      "narrative_grasp": 0.4193,
+      "boundary_type": "cognition",
+      "novel_id": "crime",
+      "novel_title": "罪与罚"
+    }
+  },
+  {
+    "novel_id": "crime",
+    "chapter": 29,
+    "question": "叙述视角如何影响读者对角色的判断？",
+    "type": "cognition",
+    "relevance": 0.583,
+    "state": {
+      "chapter": 29,
+      "progress": 0.6905,
+      "role_understanding": 0.6689,
+      "culture_schema": 0.5264,
+      "boundary_intensity": 0.6016,
+      "narrative_grasp": 0.6642,
+      "boundary_type": "culture",
+      "novel_id": "crime",
+      "novel_title": "罪与罚"
+    }
+  },
+  {
+    "novel_id": "crime",
+    "chapter": 36,
+    "question": "这一事件反映了怎样的社会制度背景？",
+    "type": "culture",
+    "relevance": 0.663,
+    "state": {
+      "chapter": 36,
+      "progress": 0.8571,
+      "role_understanding": 0.7557,
+      "culture_schema": 0.6004,
+      "boundary_intensity": 0.4445,
+      "narrative_grasp": 0.7406,
+      "boundary_type": "culture",
+      "novel_id": "crime",
+      "novel_title": "罪与罚"
+    }
+  },
+  {
+    "novel_id": "crime",
+    "chapter": 37,
+    "question": "叙述视角如何影响读者对角色的判断？",
+    "type": "cognition",
+    "relevance": 0.614,
+    "state": {
+      "chapter": 37,
+      "progress": 0.881,
+      "role_understanding": 0.7821,
+      "culture_schema": 0.5019,
+      "boundary_intensity": 0.3383,
+      "narrative_grasp": 0.7904,
+      "boundary_type": "cognition",
+      "novel_id": "crime",
+      "novel_title": "罪与罚"
+    }
+  },
+  {
+    "novel_id": "crime",
+    "chapter": 42,
+    "question": "这一事件反映了怎样的社会制度背景？",
+    "type": "culture",
+    "relevance": 0.659,
+    "state": {
+      "chapter": 42,
+      "progress": 1.0,
+      "role_understanding": 0.758,
+      "culture_schema": 0.5932,
+      "boundary_intensity": 0.25,
+      "narrative_grasp": 0.851,
+      "boundary_type": "culture",
+      "novel_id": "crime",
+      "novel_title": "罪与罚"
+    }
+  }
+]

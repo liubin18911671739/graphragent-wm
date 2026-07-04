@@ -1,0 +1,22 @@
+# Paper documents (local only, not for GitHub)
+*.docx
+*.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+
+# Large model weights (not part of WM experiment)
+*.bin
+*.safetensors
